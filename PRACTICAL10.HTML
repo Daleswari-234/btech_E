@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Div and Span Layout</title>
+
+    <style>
+        /* Page styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+        }
+
+        /* Header */
+        .header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Navigation */
+        .nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .nav span {
+            color: white;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        /* Main content */
+        .container {
+            display: flex;
+            padding: 20px;
+        }
+
+        .content {
+            flex: 70%;
+            background-color: white;
+            padding: 20px;
+            margin-right: 10px;
+        }
+
+        .sidebar {
+            flex: 30%;
+            background-color: #ecf0f1;
+            padding: 20px;
+        }
+
+        /* Highlight text */
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <div class="header">
+        <h1>My Website</h1>
+        <p>Learning <span class="highlight">Div</span> and <span class="highlight">Span</span></p>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav">
+        <span>Home</span>
+        <span>About</span>
+        <span>Contact</span>
+    </div>
+
+    <!-- Main Section -->
+    <div class="container">
+
+        <div class="content">
+            <h2>Main Content</h2>
+            <p>
+                This is the main content area.  
+                <span class="highlight">Span</span> is used to style
+                specific words inside a paragraph.
+            </p>
+        </div>
+
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            <p>This is a sidebar created using a div.</p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <p>© 2025 My Website</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Listeners Demo</title>
+</head>
+<body>
+    <input type="text" id="nameInput" placeholder="Type your name">
+    <button id="greetBtn">Greet Me</button>
+    <p id="greeting"></p>
+
+    <script>
+        const input = document.getElementById('nameInput');
+        const button = document.getElementById('greetBtn');
+        const greeting = document.getElementById('greeting');
+
+        // Mouse click event
+        button.addEventListener('click', () => {
+            greeting.innerHTML = `Hello, ${input.value || 'Guest'}!`;
+        });
+
+        // Keyboard event (Enter key)
+        input.addEventListener('keypress', (event) => {
+            if(event.key === 'Enter'){
+                button.click(); // simulate button click
+            }
+        });
+    </script>
+</body>
+</html>
+✅ Explanation:

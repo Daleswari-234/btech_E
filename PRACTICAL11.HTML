@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Conditional Statements & Loops Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        pre {
+            background-color: #f0f0f0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>JavaScript Conditional Statements & Loops Demo</h2>
+
+<div id="output"></div>
+
+<script>
+    let output = "";
+
+    // -----------------------------
+    // 1️⃣ Conditional Statements
+    // -----------------------------
+    let num = 15;
+
+    // if…else
+    if (num > 0) {
+        output += `Number ${num} is positive.<br>`;
+    } else if (num < 0) {
+        output += `Number ${num} is negative.<br>`;
+    } else {
+        output += `Number is zero.<br>`;
+    }
+
+    // switch…case
+    let day = 3;
+    switch(day) {
+        case 1:
+            output += "Today is Monday.<br>";
+            break;
+        case 2:
+            output += "Today is Tuesday.<br>";
+            break;
+        case 3:
+            output += "Today is Wednesday.<br>";
+            break;
+        default:
+            output += "Invalid day.<br>";
+    }
+
+    // -----------------------------
+    // 2️⃣ For Loop
+    // -----------------------------
+    output += "<br>For Loop (1 to 5): ";
+    for (let i = 1; i <= 5; i++) {
+        output += i + " ";
+    }
+
+    // -----------------------------
+    // 3️⃣ While Loop
+    // -----------------------------
+    output += "<br><br>While Loop (count down 5 to 1): ";
+    let j = 5;
+    while (j > 0) {
+        output += j + " ";
+        j--;
+    }
+
+    // -----------------------------
+    // 4️⃣ Do…While Loop
+    // -----------------------------
+    output += "<br><br>Do…While Loop (1 to 3): ";
+    let k = 1;
+    do {
+        output += k + " ";
+        k++;
+    } while (k <= 3);
+
+    // Display output
+    document.getElementById("output").innerHTML = output;
+</script>
+
+</body>
+</html>

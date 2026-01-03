@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced CSS Demo</title>
+
+    <style>
+        /* ====== Body Styling ====== */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        /* ====== Header with Background Image ====== */
+        header {
+            background-image: url("https://images.unsplash.com/photo-1503264116251-35a269479413");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        /* ====== Main Container ====== */
+        .container {
+            width: 80%;
+            margin: 30px auto; /* Margin example */
+        }
+
+        /* ====== Box Model Example ====== */
+        .box {
+            background-color: #ffffff;
+            border: 3px solid #4CAF50;   /* Border */
+            padding: 20px;              /* Padding */
+            margin-bottom: 30px;         /* Margin */
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* ====== Image Box ====== */
+        .image-box {
+            background-image: url("https://images.unsplash.com/photo-1522199710521-72d69614c702");
+            background-size: cover;
+            background-position: center;
+            height: 250px;
+            border: 5px dashed #333;
+            padding: 20px;
+            margin: 20px 0;
+            color: white;
+        }
+
+        /* ====== Footer ====== */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Advanced CSS Web Page</h1>
+        <p>Box Model • Background Images • Borders • Margins • Padding</p>
+    </header>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Box Model Example</h2>
+            <p>
+                This box demonstrates the CSS Box Model.
+                It includes <strong>margin</strong>, <strong>border</strong>,
+                <strong>padding</strong>, and <strong>content</strong>.
+            </p>
+        </div>
+
+        <div class="image-box">
+            <h2>Background Image Box</h2>
+            <p>This div uses a background image with padding and borders.</p>
+        </div>
+
+        <div class="box">
+            <h2>Why Box Model is Important?</h2>
+            <p>
+                The box model helps control spacing and layout of elements
+                on a web page using margin, border, and padding.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Advanced CSS Demo</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Functions & Scope Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        .output {
+            background-color: #f0f0f0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>JavaScript: Functions & Variable Scope</h2>
+
+<div class="output" id="output"></div>
+
+<script>
+    let output = "";
+
+    // -----------------------------
+    // 1️⃣ User-Defined Function
+    // -----------------------------
+    function greet(name) {
+        return `Hello, ${name}! Welcome to JavaScript.<br>`;
+    }
+
+    // Invoking the function
+    output += greet("Alice");
+    output += greet("Bob");
+
+    // -----------------------------
+    // 2️⃣ Function with Arithmetic
+    // -----------------------------
+    function addNumbers(a, b) {
+        return a + b;
+    }
+
+    let sum = addNumbers(10, 25);
+    output += `<br>Sum of 10 and 25 is: ${sum}<br>`;
+
+    // -----------------------------
+    // 3️⃣ Variable Scope Demonstration
+    // -----------------------------
+    function scopeDemo() {
+        var varVariable = "I am var (function-scoped)";
+        let letVariable = "I am let (block-scoped)";
+        const constVariable = "I am const (block-scoped)";
+
+        output += `<br>Inside function:<br>`;
+        output += varVariable + "<br>";
+        output += letVariable + "<br>";
+        output += constVariable + "<br>";
+
+        if (true) {
+            var varVariable = "I am var inside if block";
+            let letVariable = "I am let inside if block";
+            const constVariable = "I am const inside if block";
+
+            output += `<br>Inside if block:<br>`;
+            output += varVariable + "<br>";   // Changes function-level var
+            output += letVariable + "<br>";   // Only block-level
+            output += constVariable + "<br>"; // Only block-level
+        }
+
+        output += `<br>After if block inside function:<br>`;
+        output += varVariable + "<br>";       // Updated by if-block var
+        output += letVariable + "<br>";       // Original let (function-level)
+        output += constVariable + "<br>";     // Original const (function-level)
+    }
+
+    scopeDemo();
+
+    // -----------------------------
+    // 4️⃣ Global vs Local Scope
+    // -----------------------------
+    var globalVar = "I am global var";
+    let globalLet = "I am global let";
+
+    function checkGlobal() {
+        output += `<br>Accessing globals inside function:<br>`;
+        output += globalVar + "<br>";
+        output += globalLet + "<br>";
+    }
+
+    checkGlobal();
+
+    document.getElementById("output").innerHTML = output;
+</script>
+
+</body>
+</html>

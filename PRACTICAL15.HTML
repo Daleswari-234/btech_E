@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Show/Hide & Toggle Class</title>
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .highlight {
+            background-color: yellow;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <p id="myPara">This is a paragraph that can be shown or hidden.</p>
+    <button id="toggleBtn">Show/Hide Paragraph</button>
+    <button id="highlightBtn">Toggle Highlight</button>
+
+    <script>
+        const para = document.getElementById('myPara');
+        const toggleBtn = document.getElementById('toggleBtn');
+        const highlightBtn = document.getElementById('highlightBtn');
+
+        // Show/Hide paragraph
+        toggleBtn.addEventListener('click', () => {
+            para.classList.toggle('hidden'); // adds/removes 'hidden' class
+        });
+
+        // Toggle CSS highlight
+        highlightBtn.addEventListener('click', () => {
+            para.classList.toggle('highlight'); // adds/removes 'highlight' class
+        });
+    </script>
+</body>
+</html>

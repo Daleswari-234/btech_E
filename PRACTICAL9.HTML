@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Mobile First Page</title>
+
+    <style>
+        /* ===== Mobile First Base Styles ===== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #1e90ff;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            background: rgba(255,255,255,0.2);
+            padding: 0.5rem;
+            border-radius: 0.3rem;
+        }
+
+        main {
+            padding: 1rem;
+        }
+
+        .cards {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .card {
+            background: #f4f4f4;
+            padding: 1rem;
+            border-radius: 0.5rem;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* ===== Tablet (min-width: 600px) ===== */
+        @media (min-width: 600px) {
+            nav ul {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            .cards {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            .card {
+                width: 48%;
+            }
+        }
+
+        /* ===== Desktop (min-width: 992px) ===== */
+        @media (min-width: 992px) {
+            body {
+                font-size: 1.1rem;
+            }
+
+            main {
+                width: 80%;
+                margin: auto;
+            }
+
+            .card {
+                width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Responsive Website</h1>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="cards">
+        <div class="card">
+            <h2>Card One</h2>
+            <p>This layout is mobile-first and uses flexible units.</p>
+        </div>
+        <div class="card">
+            <h2>Card Two</h2>
+            <p>Media queries adjust layout for tablets and desktops.</p>
+        </div>
+        <div class="card">
+            <h2>Card Three</h2>
+            <p>Fully responsive design using Flexbox.</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 Responsive Design Demo</p>
+</footer>
+
+</body>
+</html>

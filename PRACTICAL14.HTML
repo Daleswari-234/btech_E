@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Manipulation Demo</title>
+    <style>
+        .box {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #333;
+            width: 250px;
+        }
+    </style>
+</head>
+<body>
+    <h2>DOM Manipulation Example</h2>
+
+    <div id="content1" class="box">This content will change using getElementById()</div>
+    <div class="box" id="content2">This content will change using querySelector()</div>
+
+    <button id="changeBtn1">Change Content 1</button>
+    <button id="changeBtn2">Change Content 2</button>
+
+    <script>
+        // Using getElementById()
+        const contentDiv1 = document.getElementById('content1');
+        const changeBtn1 = document.getElementById('changeBtn1');
+
+        changeBtn1.addEventListener('click', () => {
+            contentDiv1.innerHTML = 'Content changed using <b>getElementById()</b>!';
+        });
+
+        // Using querySelector()
+        const contentDiv2 = document.querySelector('#content2');
+        const changeBtn2 = document.getElementById('changeBtn2');
+
+        changeBtn2.addEventListener('click', () => {
+            contentDiv2.innerHTML = 'Content changed using <b>querySelector()</b>!';
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Selectors Demo</title>
+
+    <style>
+        /* ===== Universal Selector ===== */
+        * {
+            font-family: Arial, sans-serif;
+        }
+
+        /* ===== ID Selector ===== */
+        #mainTitle {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* ===== Class Selector ===== */
+        .highlight {
+            background-color: lightyellow;
+            border: 2px solid orange;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        /* ===== Descendant Selector ===== */
+        div p {
+            color: green;
+            font-size: 16px;
+        }
+
+        /* ===== Group Selector ===== */
+        h2, h3, footer {
+            color: purple;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="mainTitle">CSS Selectors Example</h1>
+
+    <div class="highlight">
+        <h2>Class Selector</h2>
+        <p>This paragraph is inside a div and styled using class selector.</p>
+    </div>
+
+    <div>
+        <h3>Descendant Selector</h3>
+        <p>This paragraph is styled because it is inside a div.</p>
+    </div>
+
+    <p>This paragraph is outside the div, so descendant selector is not applied.</p>
+
+    <footer>
+        Group selector is applied to h2, h3, and footer.
+    </footer>
+
+</body>
+</html>
